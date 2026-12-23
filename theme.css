@@ -1,0 +1,12 @@
+/* EZZ.HOUSE - ink navy cloth, tailor's chalk, brass thimble */
+:root{--scheme:dark;--bg:#10151f;--bg2:#171e2b;--card:#1c2433;--line:rgba(236,228,212,.12);--line2:rgba(236,228,212,.28);--tx:#efe9dc;--tx2:#bfbcb3;--mut:#8f9099;--acc:#d3b071;--acc2:#d3b071;--accTx:#14171f;--btn:#d3b071;--in:#141b27;--glow:rgba(211,176,113,.07);--disp:'Bodoni Moda',serif;--dispAr:'Noto Naskh Arabic',serif;--dispW:500;--r:0px;--rb:0px;--bqShade:rgba(8,11,18,.6)}
+html[lang=en] h1,html[lang=en] h2{letter-spacing:-.045em;line-height:.96}html[lang=en] .hero h1{font-size:clamp(60px,9vw,152px)}html[lang=en] .head h2{font-size:clamp(40px,5.6vw,88px)}html[lang=ar] h1,html[lang=ar] h2{line-height:1.45}
+#feature{background:repeating-linear-gradient(90deg,transparent 0 27px,rgba(236,228,212,.045) 27px 28px),#141a26}
+.marquee{background:#efe9dc;border:0}.mq div{color:#10151f;font-family:var(--disp);font-style:italic;font-size:21px;text-transform:none;letter-spacing:-.01em}html[lang=ar] .mq div{font-family:var(--dispAr);font-style:normal}.mq i{color:#97763c}
+.foot{background:#0a0e15}.foot .brand small,.foot .soc,.foot .call{color:#d3b071}
+.ez-g{grid-template-columns:1fr 1.1fr}.ez-s{aspect-ratio:700/885;position:sticky;top:84px}
+.ez-m{position:absolute;inset:0;-webkit-mask:url(media/suit-m.png) center/100% 100%;mask:url(media/suit-m.png) center/100% 100%;isolation:isolate}.ez-m>*{position:absolute;inset:0;width:100%;height:100%}.ez-m i{mix-blend-mode:multiply;transition:background .5s}.ez-m.as>img,.ez-m.as #ezC{opacity:0}
+.ez-m .ez-p{opacity:0;mix-blend-mode:soft-light;background:repeating-linear-gradient(91deg,transparent 0 1.5%,rgba(255,255,255,.95) 1.5% 1.68%)}.ez-m.pin .ez-p{opacity:.75}
+.ez-s:after{content:"";position:absolute;inset:76% 0 0;background:linear-gradient(0deg,rgba(8,11,18,.85),transparent)}.ez-i{font:400 30px/1 'Herr Von Muellerhoff','Aref Ruqaa',cursive!important;color:#d3b071!important;font-size:40px!important}
+@media (max-width:1000px){.ez-g{grid-template-columns:1fr}.ez-s{position:relative;top:0}}
+@media (max-width:600px){html[lang=en] .hero h1{font-size:62px!important}.ez-s{margin:0 -18px}}
